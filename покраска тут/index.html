@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Покраска тут</title>
+    <!-- Подключаем внешний файл стилей -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="header-inner"> <!-- ДОБАВЛЕН ДЛЯ ЦЕНТРИРОВАНИЯ СОДЕРЖИМОГО ШАПКИ -->
+            <!-- Логотип как кнопка на главную -->
+            <a href="index.html" class="logo-link">
+                <img src="logo.png" alt="Logo">
+            </a>
+            
+            <nav>
+                <a href="#about">О нас</a>
+                <a href="#achievements">Достижения</a>
+                <a href="#training">Обучение</a>
+                <a href="#services">Услуги</a>
+                <a href="#contacts">Контакты</a>
+                <a href="tel:+79990000000" class="phone-link">+7 (960) 009-89-80</a> <!-- КЛАСС ИСПРАВЛЕН НА phone-link -->
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>ПОКРАСКА ТУТ</h1>
+            <p>Вернем вашему автомобилю заводской блеск и защитим его на долгие годы.</p>
+            <a href="#contacts" class="btn">Записаться на осмотр тут</a>
+        </div>
+    </section>
+
+    <div class="container"> <!-- ОСНОВНОЙ КОНТЕЙНЕР ДЛЯ ВСЕХ СЕКЦИЙ КОНТЕНТА -->
+        <!-- КРАТКО О ВАС (ИСПОЛЬЗУЕМ FLEXBOX) -->
+        <section id="about" class="about-flex">
+            <div class="about-text">
+                <h2>Кратко о студии</h2>
+                <p>POKRASKA TUT — более 23 лет профессионального детейлинга и кузовного ремонта. 
+                Весь спектр услуг: от покраски и полировки до реставрации салона и защитных покрытий. Гарантируем высокое качество и идеальный результат!</p>
+            </div>
+            <div class="about-image">
+                <!-- Место для фото студии -->
+                <img src="onas.jpg" alt="Студия">
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ ДОСТИЖЕНИЯ (1 КАРТОЧКА, как было в последней версии) -->
+        <section id="achievements">
+            <h2 class="section-title">Наши достижения</h2>
+            <div class="achievements-grid">
+                
+                <!-- Карточка 1 - Премия 2ГИС -->
+                <div class="achievement-card">
+                    <img src="gis.jpg" alt="Премия 2ГИС" class="achieve-img">
+                    <div class="achieve-info">
+                        <h3>Премия 2ГИС</h3>
+                        <p>Наша команда получила «Премию 2ГИС», став лучшими в номинации «Лучший детейлинг в Архангельске» 2025 г.</p>
+                    </div>
+                </div>
+
+                <!-- Если нужно 4 карточки, верни сюда остальные 3:
+                <div class="achievement-card">...</div>
+                <div class="achievement-card">...</div>
+                <div class="achievement-card">...</div>
+                -->
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ ОБУЧЕНИЕ -->
+        <section id="training"> <!-- УБРАН class="container" -->
+            <h2 class="section-title">Наше обучение</h2>
+            <div class="training-grid">
+                
+                <!-- Обучение 1 -->
+                <div class="training-card">
+                    <img src="learn1.png" alt="Обучение покраске" class="training-img">
+                    <div class="training-info">
+                        <h3>Детейлинг - полировка</h3>
+                    </div>
+                </div>
+
+                <!-- Обучение 2 -->
+                <div class="training-card">
+                    <img src="learn2.png" alt="Детейлинг обучение" class="training-img">
+                    <div class="training-info">
+                        <h3>Курс «Автомоляр»</h3>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ УСЛУГИ -->
+        <section id="services"> <!-- УБРАН class="container" -->
+            <h2 class="section-title">Наши услуги</h2>
+            <div class="services-grid">
+                <!-- 1 -->
+                <div class="service-card">
+                    <div class="service-img"><img src="pokraska.png" alt="Покраска"></div>
+                    <div class="service-info"><h3>Покраска любой сложности</h3></div>
+                </div>
+                <!-- 2 -->
+                <div class="service-card">
+                    <div class="service-img"><img src="kuzov.png" alt="Ремонт"></div>
+                    <div class="service-info"><h3>Кузовной ремонт любой сложности</h3></div>
+                </div>
+                <!-- 3 -->
+                <div class="service-card">
+                    <div class="service-img"><img src="plenka.png" alt="Пленка"></div>
+                    <div class="service-info"><h3>Нанесение полиуретановой пленки</h3></div>
+                </div>
+                <!-- 4 -->
+                <div class="service-card">
+                    <div class="service-img"><img src="vmyatina.png" alt="PDR"></div>
+                    <div class="service-info"><h3>Удаление вмятин без покраски (PDR)</h3></div>
+                </div>
+                <!-- 5 -->
+                <div class="service-card">
+                    <div class="service-img"><img src="remont.png" alt="Косметика"></div>
+                    <div class="service-info"><h3>Косметический ремонт кузова</h3></div>
+                </div>
+                <!-- 6 -->
+                <div class="service-card">
+                    <div class="service-img"><img src="shum.png" alt="Шумка"></div>
+                    <div class="service-info"><h3>Шумоизоляция</h3></div>
+                </div>
+                <!-- 7 -->
+                <div class="service-card">
+                    <div class="service-img"><img src="zidki.png" alt="Подкрылки"></div>
+                    <div class="service-info"><h3>Жидкие подкрылки</h3></div>
+                </div>
+                <!-- 8 -->
+<div class="service-card">
+                    <div class="service-img"><img src="kvar.png" alt="Кварц"></div>
+                    <div class="service-info"><h3>Нанесение любых кварцевых покрытий</h3></div>
+                </div>
+                <!-- 9 -->
+                <div class="service-card">
+                    <div class="service-img"><img src="polirovka.png" alt="Полировка"></div>
+                    <div class="service-info"><h3>Полировка</h3></div>
+                </div>
+                <!-- 10 -->
+                <div class="service-card">
+                    <div class="service-img"><img src="tuning.png" alt="Тюнинг"></div>
+                    <div class="service-info"><h3>Тюнинг</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ КОНТАКТЫ -->
+        <section id="contacts" class="auto-contacts">
+            <h2 class="section-title">Как нас найти</h2> <!-- ЗАГОЛОВОК ВЫНЕСЕН ИЗ ЛИШНЕГО DIV -->
+               <div class="contact-links-grid">
+                
+                <!-- 1. Карточка АДРЕС -->
+                <a href="https://go.2gis.com/lsD3m" target="_blank" class="contact-item">
+                    <img src="maps-icon.png" alt="Maps" class="contact-img-icon">
+                    <h3>Наш адрес</h3>
+                    <p>г. Архангельск, адрес: Талажское шоссе 1к1 ст.8</p>
+                    <span class="contact-btn">Открыть карты</span>
+                </a>
+
+                <!-- 2. Карточка ПРИЛОЖЕНИЕ MAX -->
+                <a href="https://max.ru/join/ys0RSHs0ajubX7U-AlYd-eM1RYNpA3yQ56DrT8jaNPI" target="_blank" class="contact-item">
+                    <img src="max-icon.png" alt="MAX" class="contact-img-icon">
+                    <h3>Группа в MAX</h3>
+                    <p>Заказывайте услуги через приложение</p>
+                    <span class="contact-btn">Перейти в MAX</span>
+                </a>
+
+                <!-- 3. Карточка ВК -->
+                <a href="https://vk.ru/pokraska_tut_sadik29" target="_blank" class="contact-item">
+                    <img src="vk-icon.png" alt="VK" class="contact-img-icon">
+                    <h3>Группа ВК</h3>
+                    <p>Следите за работами и новостями</p>
+                    <span class="contact-btn">Перейти в ВК</span>
+                </a>
+
+                <!-- 4. Карточка telegram -->
+                <a href="https://t.me/pokraska_tutSadik" target="_blank" class="contact-item"> <!-- ДОБАВЛЕН target="_blank" -->
+                    <img src="tg-icon.png" alt="Telegram" class="contact-img-icon">
+                    <h3>Группа Telegram</h3>
+                    <p>Следите за работой и новостями</p>
+                    <span class="contact-btn">Перейти в Telegram</span>
+                </a>
+            </div>
+        </section>
+    </div> <!-- ЗАКРЫТИЕ ОСНОВНОГО КОНТЕЙНЕРА -->
+
+    <footer>
+        <p>&copy; 2026 POKRASKA TUT. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>
